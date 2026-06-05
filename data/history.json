@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Who was the first President of the USA?",
+    "options": ["Abraham Lincoln", "George Washington", "John Adams", "Thomas Jefferson"],
+    "answer": "George Washington",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In which year did World War II end?",
+    "options": ["1945", "1939", "1918", "1950"],
+    "answer": "1945",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which empire built the Colosseum?",
+    "options": ["Greek", "Roman", "Ottoman", "Persian"],
+    "answer": "Roman",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was known as the Iron Chancellor?",
+    "options": ["Bismarck", "Churchill", "Napoleon", "Stalin"],
+    "answer": "Bismarck",
+    "difficulty": "hard"
+  }
+]

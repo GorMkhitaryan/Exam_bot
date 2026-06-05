@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is a correct variable name?",
+    "options": ["1name", "name_1", "name-1", "name 1"],
+    "answer": "name_1",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does print() do?",
+    "options": ["Deletes code", "Shows output", "Creates file", "Stops program"],
+    "answer": "Shows output",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which data type is list?",
+    "options": ["[]", "{}", "()", "<>"],
+    "answer": "[]",
+    "difficulty": "medium"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "question": "Choose the correct synonym of 'big'",
+    "options": ["small", "large", "tiny", "short"],
+    "answer": "large",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Choose the correct past tense of 'go'",
+    "options": ["goed", "went", "gone", "goes"],
+    "answer": "went",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which is correct?",
+    "options": ["He don't know", "He doesn't know", "He not know", "He isn't know"],
+    "answer": "He doesn't know",
+    "difficulty": "medium"
+  }
+]

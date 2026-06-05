@@ -1,0 +1,32 @@
+[
+  {
+    "question": "5 + 3 = ?",
+    "options": ["6", "7", "8", "9"],
+    "answer": "8",
+    "difficulty": "easy"
+  },
+  {
+    "question": "12 × 4 = ?",
+    "options": ["36", "48", "52", "44"],
+    "answer": "48",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Square root of 81?",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9",
+    "difficulty": "medium"
+  },
+  {
+    "question": "x + 5 = 12, x = ?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Area of square with side 4?",
+    "options": ["12", "14", "16", "18"],
+    "answer": "16",
+    "difficulty": "hard"
+  }
+]
